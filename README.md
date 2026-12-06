@@ -59,8 +59,10 @@ This downloads `levelN.json` (for example `level3.json`).
 ### Networking concepts studied
 
 - **TCP/IP addressing** (IPv4 addresses)
+- **Subnet masks** and CIDR notation
 - **Default gateways** and routing tables
 - **Routers and switches**
+- **OSI layers**
 
 ### References
 
